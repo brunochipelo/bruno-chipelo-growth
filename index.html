@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bruno Chipelo Growth Marketing — Gestão de Tráfego Pago & Automação de Dados</title>
+<meta name="description" content="Consultoria de growth marketing especializada em gestão de tráfego pago (Google Ads, Meta Ads, LinkedIn Ads), automação de dados de marketing e dashboards executivos.">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#0a0e1a;
+    --bg-soft:#111827;
+    --card:#1a2332;
+    --border:#1f2a3d;
+    --text:#e5e7eb;
+    --muted:#9ca3af;
+    --accent:#3b82f6;
+    --accent-soft:rgba(59,130,246,0.1);
+    --success:#10b981;
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:16px}
+  .container{max-width:1100px;margin:0 auto;padding:0 24px}
+  header{background:var(--bg-soft);border-bottom:1px solid var(--border);padding:20px 0;position:sticky;top:0;z-index:10}
+  .nav{display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:1.1rem;font-weight:700;letter-spacing:-0.02em}
+  .logo span{color:var(--accent)}
+  nav ul{list-style:none;display:flex;gap:28px}
+  nav a{color:var(--muted);text-decoration:none;font-size:0.92rem;transition:color 0.2s}
+  nav a:hover{color:var(--text)}
+  .hero{padding:96px 0 72px;text-align:center}
+  .hero h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;letter-spacing:-0.03em;line-height:1.1;margin-bottom:24px}
+  .hero h1 span{background:linear-gradient(135deg,#3b82f6,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .hero p{font-size:1.15rem;color:var(--muted);max-width:680px;margin:0 auto 36px}
+  .badge{display:inline-block;padding:6px 14px;background:var(--accent-soft);color:var(--accent);border-radius:999px;font-size:0.82rem;font-weight:500;margin-bottom:24px;border:1px solid rgba(59,130,246,0.25)}
+  section{padding:72px 0;border-top:1px solid var(--border)}
+  h2{font-size:2rem;font-weight:700;letter-spacing:-0.02em;margin-bottom:16px;text-align:center}
+  .section-sub{color:var(--muted);text-align:center;max-width:640px;margin:0 auto 48px}
+  .grid{display:grid;gap:24px}
+  .grid-3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:28px;transition:transform 0.2s,border-color 0.2s}
+  .card:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .card h3{font-size:1.15rem;margin-bottom:12px;font-weight:600}
+  .card p{color:var(--muted);font-size:0.95rem}
+  .card-icon{width:42px;height:42px;border-radius:10px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:1.3rem}
+  .clients{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+  .client-pill{padding:8px 18px;background:var(--card);border:1px solid var(--border);border-radius:999px;font-size:0.92rem;color:var(--text)}
+  .api-section{background:var(--bg-soft)}
+  .api-card{max-width:820px;margin:0 auto;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:40px}
+  .api-card h3{font-size:1.3rem;margin-bottom:20px;color:var(--accent)}
+  .api-card p{margin-bottom:16px}
+  .api-card ul{margin:16px 0 16px 24px;color:var(--muted)}
+  .api-card li{margin-bottom:8px}
+  .api-card code{background:var(--bg);padding:2px 8px;border-radius:4px;font-size:0.9em;color:#fbbf24}
+  .lang-toggle{display:flex;gap:8px;justify-content:center;margin-bottom:32px}
+  .lang-btn{padding:8px 20px;background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:8px;cursor:pointer;font-size:0.88rem;transition:all 0.2s;font-family:inherit}
+  .lang-btn.active{background:var(--accent);color:white;border-color:var(--accent)}
+  .lang-content{display:none}
+  .lang-content.active{display:block}
+  .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:720px;margin:0 auto}
+  .contact-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px;text-align:center}
+  .contact-card .label{font-size:0.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:8px}
+  .contact-card .value{font-size:1rem;font-weight:500;word-break:break-word}
+  .contact-card a{color:var(--accent);text-decoration:none}
+  footer{background:var(--bg-soft);border-top:1px solid var(--border);padding:32px 0;text-align:center;color:var(--muted);font-size:0.88rem}
+  footer p{margin-bottom:6px}
+  @media(max-width:640px){
+    nav ul{display:none}
+    .hero{padding:64px 0 48px}
+    section{padding:56px 0}
+    .api-card{padding:24px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">Bruno Chipelo <span>Growth</span></div>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#clientes">Clientes</a></li>
+        <li><a href="#api">API Use Case</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="sobre">
+    <div class="container">
+      <span class="badge">Growth Marketing &amp; Data Automation</span>
+      <h1>Tráfego pago e <span>dados de marketing</span> para crescimento previsível</h1>
+      <p>Consultoria especializada em gestão de campanhas pagas, automação de pipelines de dados e dashboards executivos para empresas de e-commerce, educação e B2B.</p>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="container">
+      <h2>Serviços</h2>
+      <p class="section-sub">Operação técnica de growth com 12 anos de experiência em mídia paga e automação de dados.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-icon">📊</div>
+          <h3>Gestão de Tráfego Pago</h3>
+          <p>Operação direta de campanhas em Google Ads, Meta Ads, LinkedIn Ads, Microsoft Ads e Bing — Search, Display, Performance Max, YouTube, Shopping e B2B.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚙️</div>
+          <h3>Automação de Dados</h3>
+          <p>Pipelines ETL que extraem dados de plataformas de mídia (via APIs oficiais), unificam métricas e centralizam tudo em um banco de dados único por cliente.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📈</div>
+          <h3>Dashboards Executivos</h3>
+          <p>Painéis customizados que conectam mídia paga, GA4, CRM e vendas — visão única de funil para tomada de decisão executiva.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3>Atribuição &amp; Mensuração</h3>
+          <p>Implementação de GA4, GTM, Search Console e modelos de atribuição multi-canal para entender o real impacto de cada investimento.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔍</div>
+          <h3>Auditoria de Contas</h3>
+          <p>Health Score multicanal, benchmarks brasileiros por nicho e Quality Gates para identificar gaps e oportunidades em contas existentes.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤖</div>
+          <h3>Integrações &amp; Tooling</h3>
+          <p>Desenvolvimento de scripts e ferramentas internas que automatizam tarefas operacionais — relatórios, alertas, sincronização entre plataformas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="clientes">
+    <div class="container">
+      <h2>Clientes Atendidos</h2>
+      <p class="section-sub">Carteira ativa em educação, e-commerce, energia solar, saúde e B2B SaaS.</p>
+      <div class="clients">
+        <span class="client-pill">B2B SaaS</span>
+        <span class="client-pill">Educação</span>
+        <span class="client-pill">Energia solar</span>
+        <span class="client-pill">Saúde</span>
+        <span class="client-pill">E-commerce</span>
+        <span class="client-pill">E-commerce</span>
+        <span class="client-pill">Serviços locais</span>
+        <span class="client-pill">E-commerce</span>
+        <span class="client-pill">Varejo</span>
+        <span class="client-pill">Serviços locais</span>
+        <span class="client-pill">Varejo</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="api" class="api-section">
+    <div class="container">
+      <h2>Google Ads API — Use Case</h2>
+      <p class="section-sub">Descrição técnica do uso da API para fins de aprovação de Developer Token.</p>
+
+      <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('pt')">Português</button>
+        <button class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+
+      <div class="api-card">
+
+        <div class="lang-content active" data-lang="pt">
+          <h3>Objetivo da Integração</h3>
+          <p>Esta empresa (<strong>Bruno Chipelo Growth Marketing</strong>, CNPJ 35.768.517/0001-00) presta serviços de gestão de tráfego pago e automação de dados de marketing. A integração com a Google Ads API tem como objetivo extrair diariamente as métricas de performance das contas de clientes que <strong>autorizaram explicitamente</strong> nossa agência a operá-las.</p>
+
+          <h3 style="margin-top:24px">Fluxo Técnico</h3>
+          <ul>
+            <li><strong>Extração:</strong> scripts em Python usando o SDK oficial <code>google-ads</code> conectam à API via OAuth 2.0 com Refresh Token.</li>
+            <li><strong>Escopo das chamadas:</strong> apenas leitura (<code>GoogleAdsService.SearchStream</code>) — relatórios diários de campanhas, grupos de anúncios, anúncios e palavras-chave.</li>
+            <li><strong>Armazenamento:</strong> os dados são carregados em um banco de dados PostgreSQL (Supabase) hospedado por nossa empresa.</li>
+            <li><strong>Visualização:</strong> dashboards executivos servidos exclusivamente para o cliente correspondente, com autenticação Basic Auth.</li>
+            <li><strong>Frequência:</strong> 1 execução por dia por cliente, geralmente em janelas de 7 a 90 dias retroativos.</li>
+          </ul>
+
+          <h3 style="margin-top:24px">Por que precisamos da API</h3>
+          <p>O processo manual via UI do Google Ads (export CSV) é inviável para operação multi-cliente diária. A API nos permite:</p>
+          <ul>
+            <li>Consolidar dados de Google Ads com Meta Ads, LinkedIn Ads, GA4 e CRM em uma única visão de funil.</li>
+            <li>Calcular métricas customizadas (CAC por unidade de negócio, ROAS por linha de produto) que não existem nativamente na UI.</li>
+            <li>Detectar anomalias diárias (queda de CTR, picos de CPC) e alertar a operação imediatamente.</li>
+            <li>Gerar relatórios executivos consolidados para os tomadores de decisão de cada cliente.</li>
+          </ul>
+
+          <h3 style="margin-top:24px">Volume Estimado</h3>
+          <p>Estimativa inicial: aproximadamente <strong>11 contas-cliente</strong>, ~<strong>1.000 a 3.000 operações por dia</strong> no total — bem abaixo do limite de 15.000 operações diárias do Basic Access.</p>
+
+          <h3 style="margin-top:24px">Segurança e Compliance</h3>
+          <p>Todos os tokens são armazenados em variáveis de ambiente (<code>.env</code>) e nunca expostos em código-fonte versionado. O acesso aos dados é restrito ao cliente proprietário da conta. Conformidade com LGPD para dados pessoais que possam aparecer em campanhas (e-mails de leads, etc).</p>
+        </div>
+
+        <div class="lang-content" data-lang="en">
+          <h3>Integration Purpose</h3>
+          <p>This company (<strong>Bruno Chipelo Growth Marketing</strong>, Brazilian Tax ID 35.768.517/0001-00) provides paid media management and marketing data automation services. The Google Ads API integration is intended to daily extract performance metrics from client accounts that have <strong>explicitly authorized</strong> our agency to manage them.</p>
+
+          <h3 style="margin-top:24px">Technical Flow</h3>
+          <ul>
+            <li><strong>Extraction:</strong> Python scripts using the official <code>google-ads</code> SDK connect to the API via OAuth 2.0 with Refresh Token.</li>
+            <li><strong>Call scope:</strong> read-only (<code>GoogleAdsService.SearchStream</code>) — daily reports for campaigns, ad groups, ads and keywords.</li>
+            <li><strong>Storage:</strong> data is loaded into a PostgreSQL database (Supabase) hosted by our company.</li>
+            <li><strong>Visualization:</strong> executive dashboards served exclusively to the corresponding client, protected by Basic Auth.</li>
+            <li><strong>Frequency:</strong> 1 execution per day per client, typically over a 7 to 90 day lookback window.</li>
+          </ul>
+
+          <h3 style="margin-top:24px">Why we need the API</h3>
+          <p>The manual process via the Google Ads UI (CSV export) is not viable for daily multi-client operations. The API allows us to:</p>
+          <ul>
+            <li>Consolidate Google Ads data with Meta Ads, LinkedIn Ads, GA4 and CRM into a single funnel view.</li>
+            <li>Calculate custom metrics (CAC per business unit, ROAS per product line) that don't exist natively in the UI.</li>
+            <li>Detect daily anomalies (CTR drops, CPC spikes) and alert the operations team immediately.</li>
+            <li>Generate consolidated executive reports for each client's decision makers.</li>
+          </ul>
+
+          <h3 style="margin-top:24px">Estimated Volume</h3>
+          <p>Initial estimate: approximately <strong>11 client accounts</strong>, ~<strong>1,000 to 3,000 operations per day</strong> in total — well below the 15,000 daily operations limit of Basic Access.</p>
+
+          <h3 style="margin-top:24px">Security and Compliance</h3>
+          <p>All tokens are stored in environment variables (<code>.env</code>) and never exposed in versioned source code. Data access is restricted to the account-owning client. LGPD (Brazilian GDPR equivalent) compliance is enforced for personal data that may appear in campaigns (lead emails, etc).</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="container">
+      <h2>Contato</h2>
+      <p class="section-sub">Para parcerias, propostas ou questões técnicas sobre integrações.</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="label">E-mail</div>
+          <div class="value"><a href="mailto:bruno.adwords1@gmail.com">bruno.adwords1@gmail.com</a></div>
+        </div>
+        <div class="contact-card">
+          <div class="label">Empresa</div>
+          <div class="value">Bruno Chipelo Growth Marketing</div>
+        </div>
+        <div class="contact-card">
+          <div class="label">CNPJ</div>
+          <div class="value">35.768.517/0001-00</div>
+        </div>
+        <div class="contact-card">
+          <div class="label">Localização</div>
+          <div class="value">Brasil — atendimento remoto nacional</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>Bruno Chipelo Growth Marketing</strong> — CNPJ 35.768.517/0001-00</p>
+    <p>© 2026 — Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script>
+  function setLang(lang){
+    document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.lang-content').forEach(c=>c.classList.remove('active'));
+    document.querySelector('.lang-btn[onclick*="'+lang+'"]').classList.add('active');
+    document.querySelector('.lang-content[data-lang="'+lang+'"]').classList.add('active');
+  }
+</script>
+
+</body>
+</html>
