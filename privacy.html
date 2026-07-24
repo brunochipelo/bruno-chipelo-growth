@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Bruno Chipelo Growth Marketing</title>
+<meta name="description" content="Política de Privacidade da Bruno Chipelo Growth Marketing, incluindo o tratamento de dados obtidos via APIs de plataformas de anúncios (Google Ads, Meta Ads, LinkedIn Ads).">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#0a0e1a;--bg-soft:#111827;--card:#1a2332;--border:#1f2a3d;--text:#e5e7eb;--muted:#9ca3af;--accent:#3b82f6}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:16px}
+  .container{max-width:820px;margin:0 auto;padding:0 24px}
+  header{background:var(--bg-soft);border-bottom:1px solid var(--border);padding:20px 0;position:sticky;top:0;z-index:10}
+  .nav{display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:1.1rem;font-weight:700;letter-spacing:-0.02em}
+  .logo span{color:var(--accent)}
+  .nav a{color:var(--muted);text-decoration:none;font-size:0.92rem}
+  .nav a:hover{color:var(--text)}
+  main{padding:56px 0 72px}
+  h1{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:8px}
+  .updated{color:var(--muted);font-size:0.9rem;margin-bottom:40px}
+  h2{font-size:1.3rem;font-weight:700;margin:36px 0 12px;letter-spacing:-0.01em}
+  p{color:#cbd5e1;margin-bottom:14px}
+  ul{margin:12px 0 14px 24px;color:#cbd5e1}
+  li{margin-bottom:8px}
+  a{color:var(--accent)}
+  code{background:var(--bg-soft);padding:2px 8px;border-radius:4px;font-size:0.9em;color:#fbbf24}
+  .highlight{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:20px 24px;margin:24px 0}
+  footer{background:var(--bg-soft);border-top:1px solid var(--border);padding:32px 0;text-align:center;color:var(--muted);font-size:0.88rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">Bruno Chipelo <span>Growth</span></div>
+    <a href="./index.html">← Voltar ao site</a>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: 30 de junho de 2026 · Bruno Chipelo Growth Marketing — CNPJ 35.768.517/0001-00</p>
+
+    <p>Esta Política de Privacidade descreve como a <strong>Bruno Chipelo Growth Marketing</strong> ("nós", "nossa empresa") coleta, utiliza, armazena e protege os dados no contexto dos nossos serviços de gestão de tráfego pago e automação de dados de marketing, em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) do Brasil.</p>
+
+    <div class="highlight">
+      <p style="margin:0"><strong>Uso de APIs de plataformas de anúncios.</strong> Nossa empresa integra-se às APIs oficiais do Google Ads, Meta Ads e LinkedIn Ads <strong>exclusivamente para leitura de métricas de performance</strong> de contas de clientes que nos autorizaram formalmente a operá-las. Não vendemos, alugamos nem compartilhamos esses dados com terceiros.</p>
+    </div>
+
+    <h2>1. Dados que tratamos</h2>
+    <p>No contexto da automação de relatórios, tratamos dados de <strong>desempenho de campanhas</strong> obtidos via APIs oficiais das plataformas de anúncios das contas que gerenciamos, tais como: impressões, cliques, custo, conversões, valor de conversão, CTR, CPC, CPM e parcela de impressões, agregados por campanha, grupo de anúncios, anúncio e palavra-chave.</p>
+    <p>Eventuais dados pessoais que apareçam nas campanhas dos clientes (por exemplo, e-mails de leads capturados em formulários de anúncio) são tratados sob responsabilidade e instrução do cliente controlador, apenas na medida necessária à prestação do serviço.</p>
+
+    <h2>2. Dados obtidos via Google Ads API</h2>
+    <p>Os dados acessados através da Google Ads API são utilizados <strong>somente</strong> para:</p>
+    <ul>
+      <li>Consolidar métricas de Google Ads com outras fontes (Meta Ads, LinkedIn Ads, GA4 e CRM) em painéis executivos privados do próprio cliente;</li>
+      <li>Calcular indicadores customizados (CAC por unidade de negócio, ROAS por linha de produto, atribuição multicanal);</li>
+      <li>Detectar anomalias diárias de performance e gerar relatórios para os tomadores de decisão do cliente.</li>
+    </ul>
+    <p>Não realizamos operações de escrita, modificação de campanhas ou upload em massa através da API neste escopo. O uso dos dados obtidos via Google Ads API está em conformidade com a <a href="https://developers.google.com/google-ads/api/policies" target="_blank" rel="noopener">Política de Uso da Google Ads API</a> e com a Política de Serviços de API do Google.</p>
+
+    <h2>3. Base legal (LGPD)</h2>
+    <p>O tratamento é realizado com base na <strong>execução de contrato</strong> (art. 7º, V) firmado com cada cliente e no <strong>legítimo interesse</strong> (art. 7º, IX) para a operação e otimização das campanhas contratadas.</p>
+
+    <h2>4. Armazenamento e segurança</h2>
+    <ul>
+      <li>Os dados são armazenados em banco PostgreSQL privado, segmentado por cliente, com controle de acesso por linha (row-level security).</li>
+      <li>Credenciais de API (developer token, OAuth client ID/secret e refresh tokens) são mantidas em variáveis de ambiente (<code>.env</code>), nunca versionadas em código-fonte nem compartilhadas com terceiros.</li>
+      <li>O acesso aos painéis é restrito ao cliente proprietário da conta, protegido por autenticação.</li>
+    </ul>
+
+    <h2>5. Compartilhamento</h2>
+    <p>Não vendemos, alugamos nem compartilhamos dados obtidos via APIs com terceiros. O acesso é limitado à equipe interna da Bruno Chipelo Growth Marketing e ao cliente proprietário dos dados.</p>
+
+    <h2>6. Retenção e revogação</h2>
+    <p>Cada cliente pode encerrar a autorização a qualquer momento. Nesse caso, o refresh token correspondente é revogado e os dados do cliente são exportados e removidos mediante solicitação.</p>
+
+    <h2>7. Direitos do titular</h2>
+    <p>Nos termos da LGPD, os titulares podem solicitar confirmação de tratamento, acesso, correção, anonimização, portabilidade e eliminação dos seus dados. As solicitações devem ser encaminhadas ao contato abaixo.</p>
+
+    <h2>8. Contato</h2>
+    <p>Dúvidas ou solicitações relativas a esta Política de Privacidade e ao tratamento de dados:<br>
+    <strong>Bruno Chipelo Growth Marketing</strong> — CNPJ 35.768.517/0001-00<br>
+    E-mail: <a href="mailto:bruno.adwords1@gmail.com">bruno.adwords1@gmail.com</a></p>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>Bruno Chipelo Growth Marketing</strong> — CNPJ 35.768.517/0001-00 · <a href="./index.html" style="color:var(--accent)">Início</a> · <a href="./terms.html" style="color:var(--accent)">Termos</a></p>
+    <p>© 2026 — Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</body>
+</html>
